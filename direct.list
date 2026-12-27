@@ -1,1 +1,12 @@
-DOMAIN-SUFFIX,example.org
+DOMAIN-SUFFIX,sciencedirect.com
+DOMAIN-SUFFIX,elsevier.com
+DOMAIN-SUFFIX,springer.com
+DOMAIN-SUFFIX,nature.com
+DOMAIN-SUFFIX,science.org
+DOMAIN-SUFFIX,ieee.org
+DOMAIN-SUFFIX,wiley.com
+DOMAIN-SUFFIX,acs.org
+DOMAIN-SUFFIX,webofscience.com
+DOMAIN-SUFFIX,scopus.com
+DOMAIN-SUFFIX,arxiv.org
+DOMAIN-SUFFIX,nih.gov
