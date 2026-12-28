@@ -1,0 +1,24 @@
+geo-auto-update: true
+geo-update-interval: 24
+
+rule-providers:
+  my-direct:
+    type: http
+    behavior: classical
+    format: text
+    interval: 3600
+    url: https://raw.githubusercontent.com/zuoy3964/VpnRules/main/direct.list
+  my-proxy:
+    type: http
+    behavior: classical
+    format: text
+    interval: 3600
+    url: https://raw.githubusercontent.com/zuoy3964/VpnRules/main/custom-proxy.list
+
+rules:
+  - RULE-SET,my-direct,DIRECT
+  - RULE-SET,my-proxy,🔰 手动选择
+  - GEOSITE,openai,🔰 手动选择
+  - GEOSITE,anthropic,🔰 手动选择
+  - GEOSITE,gfw,🔰 手动选择
+  - MATCH,DIRECT
